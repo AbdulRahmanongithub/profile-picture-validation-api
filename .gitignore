@@ -1,0 +1,11 @@
+bin/
+obj/
+packages/
+.vs/
+*.user
+ProfileVerificationApi/App_Data/Models/*.onnx
+ProfileVerificationApi/App_Data/*.log
+*.suo
+_previous_attempt/
+*.log
+body.json
